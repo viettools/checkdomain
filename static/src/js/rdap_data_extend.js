@@ -123,6 +123,18 @@ var rdap_data_extend = `
     "ws": {
         "rdap": "https://rdap.website.ws/"
     },
+    "aw": {
+        "rdap": "https://rdap.nic.aw/"
+    },
+    "qa": {
+        "rdap": "https://rdap.registry.qa/"
+    },
+    "mq": {
+        "rdap": "https://rdap.nic.mq/"
+    },
+    "gf": {
+        "rdap": "https://rdap.nic.gf/"
+    },
     "br.com": {
         "rdap": "https://rdap.centralnic.com/br.com/"
     },
