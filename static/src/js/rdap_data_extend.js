@@ -129,12 +129,6 @@ var rdap_data_extend = `
     "qa": {
         "rdap": "https://rdap.registry.qa/"
     },
-    "mq": {
-        "rdap": "https://rdap.nic.mq/"
-    },
-    "gf": {
-        "rdap": "https://rdap.nic.gf/"
-    },
     "br.com": {
         "rdap": "https://rdap.centralnic.com/br.com/"
     },

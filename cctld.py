@@ -155,7 +155,7 @@ class WhOISccTLD:
             # 'mt': 'https://www.nic.org.mt/dotmt/',
             'mu': 'whois.nic.mu',
             # 'mv': 'dhiraagu.com.mv',
-            'mw': 'whois.nic.mw',
+            'mw': 'whois.registrar.mw',
             'mx': 'whois.mx', # recheck
             'my': 'rdap.mynic.my',
             'mz': 'whois.nic.mz',
