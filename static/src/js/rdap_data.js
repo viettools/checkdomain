@@ -1536,6 +1536,9 @@ var rdap_data = `
     "post": {
         "rdap": "https://rdap.identitydigital.services/rdap/"
     },
+    "pr": {
+        "rdap": "https://rdap.identitydigital.services/rdap/"
+    },
     "pro": {
         "rdap": "https://rdap.identitydigital.services/rdap/"
     },
@@ -2409,6 +2412,9 @@ var rdap_data = `
     "george": {
         "rdap": "https://rdap.nic.george/"
     },
+    "gf": {
+        "rdap": "https://rdap.nic.gf/"
+    },
     "gmx": {
         "rdap": "https://rdap.nic.gmx/"
     },
@@ -2588,6 +2594,9 @@ var rdap_data = `
     },
     "moto": {
         "rdap": "https://rdap.nic.moto/"
+    },
+    "mq": {
+        "rdap": "https://rdap.nic.mq/"
     },
     "ms": {
         "rdap": "https://rdap.nic.ms/"
@@ -3415,9 +3424,6 @@ var rdap_data = `
         "rdap": "https://rdap.teleinfo.cn/"
     },
     "shouji": {
-        "rdap": "https://rdap.teleinfo.cn/"
-    },
-    "xihuan": {
         "rdap": "https://rdap.teleinfo.cn/"
     },
     "xn--vuq861b": {
