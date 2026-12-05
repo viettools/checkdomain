@@ -225,21 +225,21 @@ class TestM(unittest.TestCase):
         response = client.post(
             '/api/v1/whois',
             headers={'X-Requested-With': 'XMLHttpRequest'},
-            json={"domain": "apple.mq"},
+            json={"domain": "nic.mq"},
         )
         data = json.loads(response.content)
         if not data['status']:
             print('Please check .mq whois server!')
             return
 
-        self.assertEqual(data['parse']['registrar'], '')
-        self.assertEqual(data['parse']['registrar_url'], '')
-        self.assertEqual(len(data['parse']['domain_status']), 0)
+        self.assertEqual(data['parse']['registrar'], 'Registry Operations')
+        self.assertEqual(data['parse']['registrar_url'], 'https://www.afnic.fr')
+        self.assertGreater(len(data['parse']['domain_status']), 0)
         self.assertGreater(len(data['parse']['nameservers']), 0)
 
-        self.assertEqual(data['parse']['creation_date'], '')
+        self.assertEqual(data['parse']['creation_date'], '2010-11-17T00:00:00Z')
         self.assertGreater(len(data['parse']['updated_date']), 0)
-        self.assertEqual(len(data['parse']['expiry_date']), 0)
+        self.assertGreater(len(data['parse']['expiry_date']), 0)
     
     def test_MR(self):
         response = client.post(
