@@ -43,8 +43,8 @@ class TestA(unittest.TestCase):
             print('Please check .ad whois server!')
             return
         
-        self.assertEqual(data['parse']['registrar'], 'SAPIM, SLU')
-        self.assertEqual(data['parse']['registrar_url'], 'https://www.sapim.com/')
+        self.assertEqual(data['parse']['registrar'], 'Markmonitor Inc.')
+        self.assertEqual(data['parse']['registrar_url'], 'https://www.markmonitor.com/')
         self.assertGreater(len(data['parse']['domain_status']), 0)
         self.assertGreater(len(data['parse']['nameservers']), 0)
         
