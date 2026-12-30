@@ -58,10 +58,10 @@ var rdap_data_extend = `
         "rdap": "https://rdap.coccaregistry.org/"
     },
     "tl": {
-        "rdap": "https://rdap.nic.tl/"
+        "rdap": "https://rdap.coccaregistry.org/"
     },
     "sb": {
-        "rdap": "https://rdap.coccaregistry.org/"
+        "rdap": "https://rdap.nic.sb/"
     },
     "af": {
         "rdap": "https://rdap.nic.af/"
@@ -128,6 +128,15 @@ var rdap_data_extend = `
     },
     "rs": {
         "rdap": "https://rdap.rnids.rs/"
+    },
+    "ng": {
+        "rdap": "https://whois.nic.net.ng/"
+    },
+    "sy": {
+        "rdap": "https://rdap.nic.sy/"
+    },
+    "ru": {
+        "rdap": "https://cctld.ru/tci-ripn-rdap/"
     },
     "br.com": {
         "rdap": "https://rdap.centralnic.com/br.com/"
