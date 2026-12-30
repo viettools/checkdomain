@@ -294,6 +294,10 @@ def query_rdap_proxy(domain: str | None = None):
             rdap_url = 'https://rdap.nic.ch'
         elif spl_domain[-1] == 'li':
             rdap_url = 'https://rdap.nic.li'
+        elif spl_domain[-1] == 'ru':
+            rdap_url = 'https://cctld.ru/tci-ripn-rdap/'
+        elif spl_domain[-1] == 'sy':
+            rdap_url = 'https://rdap.nic.sy/'
     
     if rdap_url:
         req = requests.Session()
