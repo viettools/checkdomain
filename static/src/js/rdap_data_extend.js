@@ -126,6 +126,9 @@ var rdap_data_extend = `
     "qa": {
         "rdap": "https://rdap.registry.qa/"
     },
+    "rs": {
+        "rdap": "https://rdap.rnids.rs/"
+    },
     "br.com": {
         "rdap": "https://rdap.centralnic.com/br.com/"
     },
