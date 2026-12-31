@@ -298,6 +298,8 @@ def query_rdap_proxy(domain: str | None = None):
             rdap_url = 'https://cctld.ru/tci-ripn-rdap/'
         elif spl_domain[-1] == 'sy':
             rdap_url = 'https://rdap.nic.sy/'
+        elif spl_domain[-1] == 'lu':
+            rdap_url = 'https://dns.lu/rdap/'
     
     if rdap_url:
         req = requests.Session()
