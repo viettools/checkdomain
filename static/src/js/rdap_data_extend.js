@@ -138,6 +138,15 @@ var rdap_data_extend = `
     "ru": {
         "rdap": "https://cctld.ru/tci-ripn-rdap/"
     },
+    "lu": {
+        "rdap": "https://dns.lu/rdap/"
+    },
+    "kw": {
+        "rdap": "https://rdap.kwregistry.kw/rdap/"
+    },
+    "za": {
+        "rdap": "https://whois.registry.net.za/rdap/"
+    },
     "br.com": {
         "rdap": "https://rdap.centralnic.com/br.com/"
     },
